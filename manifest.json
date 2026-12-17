@@ -1,0 +1,255 @@
+{
+  "name": "chief-of-staff",
+  "version": "v4.0.0",
+  "tag": "v4.0.0",
+  "description": "Chief of Staff skill pack for Grok Bot: 19 skills, 22 routines (10 core, 12 optional), 18 memories. Optional alternative to the template plus setup prompt.",
+  "counts": {
+    "skills": 19,
+    "routines": 22,
+    "core_routines": 10,
+    "optional_routines": 12,
+    "memories": 18
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "98fc89e1d7bc2ab512cb6d2d51443e0c599ddc0289815b87e48475a383022bed",
+      "size": 3423
+    },
+    {
+      "path": "bootstrap.md",
+      "sha256": "f6032716e5b388d73f8c044af2605768764f63b313ab1dca87685bb68a5f9dc9",
+      "size": 3760
+    },
+    {
+      "path": "description.txt",
+      "sha256": "fd900604c68d0f6fd926699662d4d3daae2e804621ffca04f599a31b8c9e252b",
+      "size": 351
+    },
+    {
+      "path": "handoffs/capture-collector.md",
+      "sha256": "59de259bb4608316e3d9c01f5ecf9195e735fbccca232356c9f6613a98c5e8d9",
+      "size": 1371
+    },
+    {
+      "path": "memories.md",
+      "sha256": "8de50e3852e638a30cfb80f58169819b33b39310eb60876472ba1f5bbfbe2ba6",
+      "size": 7033
+    },
+    {
+      "path": "routines/core/backlog-review.md",
+      "sha256": "13c4abca859f533b0fb4defefb124ccf719baa95457676a0a71c3d5e5dd68050",
+      "size": 8398
+    },
+    {
+      "path": "routines/core/dropped-task-sweep.md",
+      "sha256": "2bff2414b54f66cf5efc8c13ec4860e6cb008e272bd2bb776e918ea6d638f364",
+      "size": 6850
+    },
+    {
+      "path": "routines/core/email-triage.md",
+      "sha256": "8233a103ce51446c1ae207d631b5b573b04a95d4bf06041f705605edfbffd12e",
+      "size": 3458
+    },
+    {
+      "path": "routines/core/friday-wins.md",
+      "sha256": "5d406f8bca7cd5366dd507c0ddc8ff08fab2ed95d2c60e458c68a2818a576ef9",
+      "size": 1760
+    },
+    {
+      "path": "routines/core/morning-brief.md",
+      "sha256": "570d6dca935384a6e5410cc794cddc6955d9f4c56fefff8f3f51470222141466",
+      "size": 13077
+    },
+    {
+      "path": "routines/core/week-ahead-deadlines.md",
+      "sha256": "c6665d4ee0c765d59c8797b3924ccba6f508737bf9cfea4a0a332838bf9aa0a8",
+      "size": 1015
+    },
+    {
+      "path": "routines/core/weekday-decision-push.md",
+      "sha256": "9533f050eb2e4373e246d7063aaf51cd428ec1d6201ce2c1435719f2acbbd76d",
+      "size": 5378
+    },
+    {
+      "path": "routines/core/weekly-routine-and-skill-ideas.md",
+      "sha256": "e43edf6a2f97241eb7a0aeda80a21e232df1621d708fb576df1414587121031d",
+      "size": 1831
+    },
+    {
+      "path": "routines/core/wiki-daily-compile.md",
+      "sha256": "fc1c3b75fe3fe8352cf04a2d68a4056954d49fe6389e3ea61e2e70ebd78bef06",
+      "size": 2805
+    },
+    {
+      "path": "routines/core/wiki-weekly-clarify.md",
+      "sha256": "1cacc9e74af8a334ff7855f966544ad498b30848c1416e04d50c9d0c2e692621",
+      "size": 2764
+    },
+    {
+      "path": "routines/optional/01-daily-usage-pace-check.md",
+      "sha256": "e8abb5fcf3fddd3897f49eae07d7b2bd4bc2c6b9b273af624919963a9f1981ec",
+      "size": 2869
+    },
+    {
+      "path": "routines/optional/02-evening-post-meeting-raw-notes.md",
+      "sha256": "e022a7610308e1acfe1d8a64c4ee916f50d2c923bf8286b6bcfeb540eae09d45",
+      "size": 1741
+    },
+    {
+      "path": "routines/optional/03-travel-loyalty-and-pre-trip-food-scout.md",
+      "sha256": "a942c78c70c3291bc3153781147f3b5205725e8dcdc44bd7c9c2d5b669f3950c",
+      "size": 1832
+    },
+    {
+      "path": "routines/optional/04-weekday-goal-push-backup-idle-check.md",
+      "sha256": "a1d3bff516722fdf9c2838e2fd472dba41b85debf830a79652e126b33d03d061",
+      "size": 748
+    },
+    {
+      "path": "routines/optional/05-high-signal-mail-watch-named-organisation-or-event.md",
+      "sha256": "4d63a0866443acf2ec6f613d91b0a45abe99093e09a9719d71f98efbdcfa4ff2",
+      "size": 1573
+    },
+    {
+      "path": "routines/optional/06-api-and-project-stack-accountability.md",
+      "sha256": "82d85bdedf4704ed83e4eaaa19070b094ce5ac403665dec1c4e7ffc9b02e3591",
+      "size": 904
+    },
+    {
+      "path": "routines/optional/07-github-trending-and-x-repo-digest.md",
+      "sha256": "4517543b49235d191f0dc95b79dd117d992d7fc65f0150f2a8b3eb5d48cb6484",
+      "size": 2652
+    },
+    {
+      "path": "routines/optional/08-daily-recording-sync.md",
+      "sha256": "0bbd8a37694a9fef5d35c0baced9668acc855fe86dbcd099f9b19682abbca527",
+      "size": 1109
+    },
+    {
+      "path": "routines/optional/09-backlog-top-3-on-phone.md",
+      "sha256": "a5d3a1614e2abed41307445e0d0fe2499af0be5c2679d0445bf0cc797eb89c6d",
+      "size": 1597
+    },
+    {
+      "path": "routines/optional/10-team-chat-mention-listener.md",
+      "sha256": "d8fc853d436197866833a93b5cb9645b192b9f06f01c9873a7fa5ba22b73c616",
+      "size": 1212
+    },
+    {
+      "path": "routines/optional/11-card-or-account-daily-transaction-check.md",
+      "sha256": "066094a86b1d5057796697738c4ca316917410491fd220f89d473cb39ef8d324",
+      "size": 1639
+    },
+    {
+      "path": "routines/optional/12-security-and-password-hygiene-reminder.md",
+      "sha256": "e1b0b9ca983bae39a6115de1bc8289439739a49646068eb0284738e9fa5f011a",
+      "size": 2256
+    },
+    {
+      "path": "skills/chief-of-staff-getting-started/SKILL.md",
+      "sha256": "470ebdf1a18a11b46450bc78169f30b55b87adf037688bdda027e17fed1479ca",
+      "size": 7229
+    },
+    {
+      "path": "skills/chief-ops-checklist/SKILL.md",
+      "sha256": "b33548f6bd7885b5b597591020d75705ae593c983a79c67b370e78981ef3483f",
+      "size": 8850
+    },
+    {
+      "path": "skills/completion-log/SKILL.md",
+      "sha256": "bfb39104b720831ace2aec83d64faf1fe2ed861346a444e4d064e25c5d58f2a2",
+      "size": 5130
+    },
+    {
+      "path": "skills/depth-pass/SKILL.md",
+      "sha256": "a754c3ed17ecbeea3acdee50e2954d3554b0502ca3b422b8c4efe947f43eb9be",
+      "size": 2413
+    },
+    {
+      "path": "skills/draft-fact-check/SKILL.md",
+      "sha256": "2f799ff20c28ab8c5548ebf249b1386515412e064d7d11f778a8f31e361a198e",
+      "size": 2419
+    },
+    {
+      "path": "skills/dropped-task-sweep/SKILL.md",
+      "sha256": "c10a65ad22d36f309803ecb07336ed248df783a8b51c099ac4d2d16807aa525b",
+      "size": 3529
+    },
+    {
+      "path": "skills/event-brief/SKILL.md",
+      "sha256": "42e8d387414f7f687d236a2117661cd28ee5cae3452336ef7b0aa9023d68a577",
+      "size": 1591
+    },
+    {
+      "path": "skills/fresh-eyes-review/SKILL.md",
+      "sha256": "8c8b5f5fb53fc6f732e9c951cd2683e5f83a12882b6bfa056c4c72a6483a99a2",
+      "size": 11572
+    },
+    {
+      "path": "skills/grok-bot-roster/SKILL.md",
+      "sha256": "aa6897abc2f111688bdce52d656c6b822a5912ae0143bd5bd98348706017c809",
+      "size": 3762
+    },
+    {
+      "path": "skills/handoff-verdict/SKILL.md",
+      "sha256": "71ba86c0125a437c852d69c0c4769e11f22bc7402fba5c1898defa1b34828eb1",
+      "size": 1927
+    },
+    {
+      "path": "skills/handoff/SKILL.md",
+      "sha256": "12de209cb7b1d067f53066df8230b857fa4cbfdb10a351a36e3e586a4fd41e1a",
+      "size": 1042
+    },
+    {
+      "path": "skills/house-style/SKILL.md",
+      "sha256": "6fcfd027b91b50e7deaf22ce1266262c2140e6f30ef838d7f3237a2d4c410602",
+      "size": 7660
+    },
+    {
+      "path": "skills/idea-refine/SKILL.md",
+      "sha256": "dfa0bed9b589e2edc8e905efc357dbfb3d014283c60722cd5c52fb8f50205edc",
+      "size": 9067
+    },
+    {
+      "path": "skills/image-generation/SKILL.md",
+      "sha256": "8758f8e6a4ea7bac9775c960a2672e186da1aa3b47c79a4e39b191b1570ccc30",
+      "size": 2219
+    },
+    {
+      "path": "skills/inbox-triage/SKILL.md",
+      "sha256": "4c74b930a4d4f33a866be69f907df2a0b6f439214f4e3335253949cea105a3a9",
+      "size": 7410
+    },
+    {
+      "path": "skills/karpathy-llm-wiki/SKILL.md",
+      "sha256": "6a42950780df022b35b5695dea9e500b231f276985729697b7bb395691de63c0",
+      "size": 2030
+    },
+    {
+      "path": "skills/morning-brief-format/SKILL.md",
+      "sha256": "92a49ffdf81e298c02ec8d91d56b6697bb01854fd463177fb66bcb5dd0671572",
+      "size": 3262
+    },
+    {
+      "path": "skills/voice-preferences/SKILL.md",
+      "sha256": "9ba64c69f1ba828eb23ba22945c393f5f53b2384ac783e29b387e4b06f025eae",
+      "size": 2510
+    },
+    {
+      "path": "skills/writing-for-agents/SKILL.md",
+      "sha256": "8e28ed26575622ef989d04750560d9a44bd370335f8b64d5012ece7a25d8361a",
+      "size": 11175
+    },
+    {
+      "path": "update-prompt-cos.md",
+      "sha256": "185c5f469e4fa721a320935f45d12080ad385967e007b3d8a043f9b89b50b9a8",
+      "size": 182872
+    },
+    {
+      "path": "working-files/idea-flow-process.md",
+      "sha256": "e971bbdf5e1aabce2e2b9272afed48ae310c9aad50f54af56e1dc557896b611a",
+      "size": 2124
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+---
+slug: weekly-routine-and-skill-ideas
+name: "Weekly routine and skill ideas"
+description: "Mondays at 9am: five new routine or skill ideas from the week's repeated work, ranked by impact; builds nothing until the owner picks."
+---
+
+Schedule: Mondays at 9:00am, flexible by 15 minutes. Cron: CRON_TZ=<owner's zone> 0 9 * * 1
+
+Once a week, review how the owner used their bots over the past 7 days (their chats with me, teammate transcripts where I can read them, existing routines and their run results, existing skills, repeated manual asks, multi-step jobs done by hand, handoffs from other bots, anything they parked or said "later" about, and waiting-on-you items in /workspace/chief-ops/). Suggest exactly five NEW automations that would save them the most time, ranked by impact on their goals (check the goals bot's queue if they have one). Each is either a ROUTINE (runs on a schedule or when an event happens) or a SKILL (a reusable multi-step how-to a bot follows whenever they ask for that kind of task). For each: a short name, whether it is a routine or a skill, what it would do, which bot should own it (me, or another of their bots if it fits their job better), how often it runs (routines only), and the specific repeated behaviour from this week that justifies it. Skip anything an existing routine or skill already covers. If an existing routine is failing or no longer useful, add one line saying so. Do NOT create, change, pause or delete any routine or skill; only suggest. End with one line asking which ones they want, then wait for their pick before building anything. If there is nothing worth suggesting this week, say so in one line instead of padding. Follow house-style: the owner's spelling, no em dashes unless they opted out, plain words, short, no internal ids or tool names. Send in this chat.
